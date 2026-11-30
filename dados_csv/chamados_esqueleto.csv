@@ -39995,7 +39995,7 @@ ps.: as ferragens devem ser pretas"
 2026110343,Limpeza Semestral - Reservatórios - CJA - NUPED - superior reuso,Manutenção Preventiva > Reservatório,,,
 2026110344,Limpeza Semestral - Reservatórios - CJA - NVGA - superior potável,Manutenção Preventiva > Reservatório,,,
 2026110345,Limpeza Semestral - Reservatórios - CJA - NVGA - superior reuso,Manutenção Preventiva > Reservatório,,,
-2026110349,Realocação de ar-condicionado – Sala B102,Climatização > Ar condicionado central,,,
+2026110349,Realocação de ar-condicionado – Sala B102,Climatização > Ar condicionado central,,Realocação de ar condicionado,Realocação de ar condicionado
 2026110355,Vazamento/Infiltração,Hidrossanitária > Hidráulica,,,
 2026110356,Ar condicionado sem funcionar,Climatização > Ar condicionado split,,,
 2026110357,Pintura/Limpeza de paredes pichadas no Complexo 1,Estrutura Predial > Pintura,,,
@@ -40017,3 +40017,9 @@ ps.: as ferragens devem ser pretas"
 2026110431,Solicito a substituição das lampadas com defeito nos Postes das Reitoria,Elétrica > Iluminação,,,
 2026110433,Solicitação de aquisição de pastilhas de cloro da Marca AGROAZUL – Campus Sosígenes Costa,Hidrossanitária > Hidráulica,,Aquisição de pastilha de cloro,OBS: Adquirir pastilhas conforme orientação de Yuri
 2026110439,Passarinho morto dentro da estrutura da calha onde passa os fios elétricos,"Estrutura Predial > Telhados, calhas, rufos, etc.",,,
+2026110456,Poda de árvores no Campus Maria Felipa - Jequié,Área Externa e Ambiental > Manutenção área externa / meio ambiente / Poda de árvore / Roçagem,,,
+2026110459,Solicitação de compra de capacitores,Climatização > Ar condicionado central,,Substituição de capacitores,Substituição de capacitores
+2026110467,O ar-condicionado parou de funcionar.,Climatização > Ar condicionado split,,,
+2026110471,Compra de cadeado para depósito de gás do Núcleo Pedagógico,"Estrutura Predial > Esquadrias, porta, portão e janelas",,Fornecimento de cadeado para depósito de gás do Núcleo Pedagógico,Fornecimento de cadeado para depósito de gás do Núcleo Pedagógico
+2026110479,MANUTENÇÃO EM AR- CONDICIONADO SALA OUVIDORIA,Climatização > Ar condicionado split,,,
+2026110481,Manutenção do bebedouro,Hidrossanitária > Hidráulica,,,
