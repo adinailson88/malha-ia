@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "gerado_em_utc": "2026-11-30T21:38:28.258805+00:00",
+  "gerado_em_utc": "2026-12-02T06:04:34.769082+00:00",
   "politica": "portal_central_manifesto_status_sem_orquestracao_pesada",
   "total_modulos": 6,
   "modulos_online": 6,
@@ -37,9 +37,9 @@
         "erro": null
       },
       "commit_main": {
-        "sha": "fa4561e47ca9",
-        "html_url": "https://github.com/adinailson88/malha-ia/commit/fa4561e47ca9fe87fc13ea2f377e1454017c307e",
-        "data": "2026-11-30T19:43:26Z"
+        "sha": "cc29f335f57f",
+        "html_url": "https://github.com/adinailson88/malha-ia/commit/cc29f335f57f51cff3509051521adfc299f92c57",
+        "data": "2026-12-02T03:33:29Z"
       },
       "dados_atualizados_em_utc": "2026-11-30T17:29:57.442607+00:00",
       "resumo_dados": {
@@ -99,11 +99,11 @@
         "erro": null
       },
       "commit_main": {
-        "sha": "2629d7de579c",
-        "html_url": "https://github.com/adinailson88/malha-previsao-chamados/commit/2629d7de579c260be625ce1484ed86f7e95badde",
-        "data": "2026-11-30T19:35:04Z"
+        "sha": "65f550962c66",
+        "html_url": "https://github.com/adinailson88/malha-previsao-chamados/commit/65f550962c665540237c68c66f7b06e2618cca94",
+        "data": "2026-12-02T03:15:33Z"
       },
-      "dados_atualizados_em_utc": "2026-11-30T11:01:16.762601+00:00",
+      "dados_atualizados_em_utc": "2026-12-01T00:13:01.101056+00:00",
       "resumo_dados": {},
       "manifest_modulo": {
         "schema_version": "1.0",
@@ -157,11 +157,11 @@
         "erro": null
       },
       "commit_main": {
-        "sha": "59dd675c8e89",
-        "html_url": "https://github.com/adinailson88/malha-previsao-custos/commit/59dd675c8e89a5ab8e62f1748757d5f0ba561950",
-        "data": "2026-11-30T11:01:31Z"
+        "sha": "23efb7a00de9",
+        "html_url": "https://github.com/adinailson88/malha-previsao-custos/commit/23efb7a00de9b6407faa97cf01534b66b326d6e9",
+        "data": "2026-12-01T16:24:35Z"
       },
-      "dados_atualizados_em_utc": "2026-11-30T11:01:30.281974+00:00",
+      "dados_atualizados_em_utc": "2026-12-01T00:13:23.456022+00:00",
       "resumo_dados": {},
       "manifest_modulo": {
         "schema_version": "1.0",
@@ -215,11 +215,11 @@
         "erro": null
       },
       "commit_main": {
-        "sha": "d8f8ad2208b9",
-        "html_url": "https://github.com/adinailson88/malha-ods-esg/commit/d8f8ad2208b9966aec5ad15e8cfe9040f71ca3e4",
-        "data": "2026-11-30T19:54:51Z"
+        "sha": "237aad0b1c57",
+        "html_url": "https://github.com/adinailson88/malha-ods-esg/commit/237aad0b1c57c2b97591c3a3d3e374f5210e23e2",
+        "data": "2026-12-02T03:54:08Z"
       },
-      "dados_atualizados_em_utc": "2026-11-30T15:12:15.914759+00:00",
+      "dados_atualizados_em_utc": "2026-12-02T02:03:01.108363+00:00",
       "resumo_dados": {},
       "manifest_modulo": {
         "schema_version": "1.0",
@@ -273,9 +273,9 @@
         "erro": null
       },
       "commit_main": {
-        "sha": "c62fa02c46de",
-        "html_url": "https://github.com/adinailson88/malha-estatisticas-associadas/commit/c62fa02c46de82ee639016ec0bfe2d23bc2cf65d",
-        "data": "2026-11-30T13:04:53Z"
+        "sha": "61cd6e34df8e",
+        "html_url": "https://github.com/adinailson88/malha-estatisticas-associadas/commit/61cd6e34df8e0f46c85eac719d9c85ed214e3d49",
+        "data": "2026-12-01T22:58:07Z"
       },
       "dados_atualizados_em_utc": "2026-10-07T00:55:44.679381+00:00",
       "resumo_dados": {},
@@ -331,11 +331,11 @@
         "erro": null
       },
       "commit_main": {
-        "sha": "78371f8cfd47",
-        "html_url": "https://github.com/adinailson88/malha-previsao-filtros/commit/78371f8cfd47a88a20801789ca2b217f89a4b325",
-        "data": "2026-11-30T18:17:22Z"
+        "sha": "c7397cc76f94",
+        "html_url": "https://github.com/adinailson88/malha-previsao-filtros/commit/c7397cc76f94c0d91d11e95b034442ed343b3492",
+        "data": "2026-12-02T03:14:56Z"
       },
-      "dados_atualizados_em_utc": "2026-11-30T04:22:13.253599+00:00",
+      "dados_atualizados_em_utc": "2026-12-02T03:14:55.395103+00:00",
       "resumo_dados": {
         "arquivos": 3,
         "linhas_dados": 180
