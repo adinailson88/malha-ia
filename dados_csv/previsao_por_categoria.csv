@@ -15,11 +15,11 @@ Reservatório,Preventiva,305,Vencedor (menor RMSE holdout = 1.57),0,1,1,__Prev_R
 "Sistemas de combate a incêndio (extintores, hidrantes)",Preventiva,66,Vencedor (menor RMSE holdout = 0.99),0,1,1,__Prev_Sistemas_de_comba
 "Telhados, calhas, rufos, etc.",Preventiva,44,Vencedor (menor RMSE holdout = 0.40),0,2,0,__Prev_Telhados_calhas_r
 Vistoria em Instalações,Preventiva,284,â€”,â€”,â€”,â€”,__Prev_Vistoria_em_Insta
-Climatização,Corretiva,1692,Vencedor (menor RMSE holdout = 4.22),0,1,-5,__Corr_Climatizacao
-Elétrica,Corretiva,1955,Vencedor (menor RMSE holdout = 3.84),0,1,2,__Corr_Eletrica
+Climatização,Corretiva,1694,Vencedor (menor RMSE holdout = 5.57),7.91,6.31,41.64,__Corr_Climatizacao
+Elétrica,Corretiva,1955,Vencedor (menor RMSE holdout = 5.22),5.92,5.33,46.12,__Corr_Eletrica
 Equipamentos de Transporte,Corretiva,24,â€”,â€”,â€”,â€”,__Corr_Equipamentos_de_T
-Estrutura Predial,Corretiva,2988,Vencedor (menor RMSE holdout = 6.34),0,1,2,__Corr_Estrutura_Predial
-Hidrossanitária,Corretiva,1407,Vencedor (menor RMSE holdout = 3.46),0,3,-1,__Corr_Hidrossanitaria
+Estrutura Predial,Corretiva,2989,Vencedor (menor RMSE holdout = 6.34),0,1,2,__Corr_Estrutura_Predial
+Hidrossanitária,Corretiva,1408,Vencedor (menor RMSE holdout = 3.46),0,3,-1,__Corr_Hidrossanitaria
 Instalação de Acessórios e Mobiliário,Corretiva,422,Vencedor (menor RMSE holdout = 6.54),0,1,0,__Corr_Instalacao_de_Ace
 Memorial,Corretiva,5,â€”,â€”,â€”,â€”,__Corr_Memorial
 Orçamento,Corretiva,4,â€”,â€”,â€”,â€”,__Corr_Orcamento
