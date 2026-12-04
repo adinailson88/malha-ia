@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "gerado_em_utc": "2026-12-03T10:35:37.038027+00:00",
+  "gerado_em_utc": "2026-12-04T17:21:02.397365+00:00",
   "politica": "portal_central_manifesto_status_sem_orquestracao_pesada",
   "total_modulos": 6,
   "modulos_online": 6,
@@ -37,12 +37,11 @@
         "erro": null
       },
       "commit_main": {
-        "sha": null,
-        "html_url": null,
-        "data": null,
-        "erro": "HTTP Error 403: rate limit exceeded"
+        "sha": "620c4f87fb00",
+        "html_url": "https://github.com/adinailson88/malha-ia/commit/620c4f87fb006b7b10a17a64376f762bf1a2eba9",
+        "data": "2026-12-04T15:21:03Z"
       },
-      "dados_atualizados_em_utc": "2026-12-03T05:41:23.347429+00:00",
+      "dados_atualizados_em_utc": "2026-12-04T14:06:50.926572+00:00",
       "resumo_dados": {
         "abas_exportadas": 393,
         "falhas": 111,
@@ -100,12 +99,11 @@
         "erro": null
       },
       "commit_main": {
-        "sha": null,
-        "html_url": null,
-        "data": null,
-        "erro": "HTTP Error 403: rate limit exceeded"
+        "sha": "ecf440f4e3fe",
+        "html_url": "https://github.com/adinailson88/malha-previsao-chamados/commit/ecf440f4e3fe41e79c6ead755d8cc7fa5f6f6ea4",
+        "data": "2026-12-04T15:10:57Z"
       },
-      "dados_atualizados_em_utc": "2026-12-02T14:00:10.446307+00:00",
+      "dados_atualizados_em_utc": "2026-12-04T09:05:16.610798+00:00",
       "resumo_dados": {},
       "manifest_modulo": {
         "schema_version": "1.0",
@@ -159,12 +157,11 @@
         "erro": null
       },
       "commit_main": {
-        "sha": null,
-        "html_url": null,
-        "data": null,
-        "erro": "HTTP Error 403: rate limit exceeded"
+        "sha": "657d72fc010d",
+        "html_url": "https://github.com/adinailson88/malha-previsao-custos/commit/657d72fc010d4576e0eab4d7131ec96400dfc961",
+        "data": "2026-12-04T09:05:19Z"
       },
-      "dados_atualizados_em_utc": "2026-12-02T14:00:12.046602+00:00",
+      "dados_atualizados_em_utc": "2026-12-04T09:05:18.625618+00:00",
       "resumo_dados": {},
       "manifest_modulo": {
         "schema_version": "1.0",
@@ -218,12 +215,11 @@
         "erro": null
       },
       "commit_main": {
-        "sha": null,
-        "html_url": null,
-        "data": null,
-        "erro": "HTTP Error 403: rate limit exceeded"
+        "sha": "0a5f458ba218",
+        "html_url": "https://github.com/adinailson88/malha-ods-esg/commit/0a5f458ba218b17878a47d72fc9221c1a7234a05",
+        "data": "2026-12-04T15:37:46Z"
       },
-      "dados_atualizados_em_utc": "2026-12-03T00:54:44.953485+00:00",
+      "dados_atualizados_em_utc": "2026-12-04T13:40:12.674372+00:00",
       "resumo_dados": {},
       "manifest_modulo": {
         "schema_version": "1.0",
@@ -277,10 +273,9 @@
         "erro": null
       },
       "commit_main": {
-        "sha": null,
-        "html_url": null,
-        "data": null,
-        "erro": "HTTP Error 403: rate limit exceeded"
+        "sha": "d4dff8d5a32a",
+        "html_url": "https://github.com/adinailson88/malha-estatisticas-associadas/commit/d4dff8d5a32a235873fe432bfee1991804d81d7c",
+        "data": "2026-12-04T10:07:36Z"
       },
       "dados_atualizados_em_utc": "2026-10-07T00:55:44.679381+00:00",
       "resumo_dados": {},
@@ -336,15 +331,14 @@
         "erro": null
       },
       "commit_main": {
-        "sha": null,
-        "html_url": null,
-        "data": null,
-        "erro": "HTTP Error 403: rate limit exceeded"
+        "sha": "1c20bdf8478c",
+        "html_url": "https://github.com/adinailson88/malha-previsao-filtros/commit/1c20bdf8478cc2a555c0692fe4788079ece6439b",
+        "data": "2026-12-04T14:17:24Z"
       },
-      "dados_atualizados_em_utc": "2026-12-03T02:48:30.450380+00:00",
+      "dados_atualizados_em_utc": "2026-12-04T13:50:19.633709+00:00",
       "resumo_dados": {
         "arquivos": 3,
-        "linhas_dados": 180
+        "linhas_dados": 178
       },
       "manifest_modulo": {
         "schema_version": "1.0",
