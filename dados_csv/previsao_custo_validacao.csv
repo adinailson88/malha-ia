@@ -1,9 +1,9 @@
 ﻿Modelo,RMSE_Médio_CV,RMSE_DesvPad_CV,N_Folds,Fold_1,Fold_2,Fold_3,Fold_4,Fold_5,Interpretação
-ARIMA,129702.93,49912.22,3,197721.03,112033.96,79353.8,,,Alta variância (modelo sensível ao período de treino)
-SARIMAX-12,126837.56,33824.48,3,174553.11,100053.55,105906.02,,,Alta variância (modelo sensível ao período de treino)
-Holt-Winters,136978.51,48891.59,3,206078.08,100303.01,104554.44,,,Alta variância (modelo sensível ao período de treino)
-Theta,115777.74,47736.29,3,183286.61,82233.96,81812.64,,,Alta variância (modelo sensível ao período de treino)
-Naive_Sazonal,158985.72,45687.5,3,206008.3,173849.94,97098.92,,,Alta variância (modelo sensível ao período de treino)
-Drift,157569.03,110336.81,3,313339.93,87613.64,71753.51,,,Alta variância (modelo sensível ao período de treino)
+ARIMA,129446.89,50171.15,3,197721.03,112033.96,78585.66,,,Alta variância (modelo sensível ao período de treino)
+SARIMAX-12,126555.64,34000.83,3,174553.11,100053.55,105060.26,,,Alta variância (modelo sensível ao período de treino)
+Holt-Winters,136761.87,49036.01,3,206078.08,100303.01,103904.53,,,Alta variância (modelo sensível ao período de treino)
+Theta,115514.12,47924.95,3,183286.61,82233.96,81021.78,,,Alta variância (modelo sensível ao período de treino)
+Naive_Sazonal,158784.75,45959.8,3,206008.3,173849.94,96496.02,,,Alta variância (modelo sensível ao período de treino)
+Drift,157392.66,110474.18,3,313339.93,87613.64,71224.4,,,Alta variância (modelo sensível ao período de treino)
 ,,,,,,,,,
 Validação Rolling-Origin com 3 folds × 12 meses cada. Compara robustez relativa entre modelos sob diferentes janelas de treino.,,,,,,,,,
