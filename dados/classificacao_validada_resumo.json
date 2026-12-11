@@ -1,5 +1,5 @@
 {
-  "gerado_em_utc": "2026-12-10T23:32:05.956828Z",
+  "gerado_em_utc": "2026-12-11T23:55:30.246072Z",
   "fonte": "https://raw.githubusercontent.com/adinailson88/classificacao-chamados/main/docs/dados/registros_linear_svc.json",
   "criterio": "maior acerto_validado em avaliacao_final.json (verdade humana M/N/P) — seletor adaptativo",
   "melhor_modelo": "linear_svc",
@@ -68,6 +68,6 @@
       ]
     }
   ],
-  "n_registros": 14870,
+  "n_registros": 14878,
   "observacao": "Classificacao validada importada do repo classificacao-chamados; sem texto do chamado. NAO substitui log_classificacao.json."
 }
